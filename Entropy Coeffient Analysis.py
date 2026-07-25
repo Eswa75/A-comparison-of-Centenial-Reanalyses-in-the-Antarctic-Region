@@ -2,7 +2,7 @@
 """
 Created on Wed Apr  3 20:15:11 2019
 
-@author: Luke
+@author: Abigail
 """
 import numpy as np
 import pandas as pd
@@ -18,7 +18,7 @@ import csv
 
 
 
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Final Results/Entropy_Coefficents/SOM43' 
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Final Results/Entropy_Coefficents/SOM43' 
 filename='ERA5_Permutations.nc'
 ncid1 =xr.open_dataset(os.path.join(directoryname,filename))
 filename='CR20_Permutations.nc'

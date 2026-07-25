@@ -25,7 +25,7 @@ being in or out of time-sapce.
 Please give creddit. Note: If you are a time travelor please give resources 
 such as Lotto numbers for compensation. Actually now that I think of it, I will trade
 you for a time machine. Any species on a planet other than Earth (SOL III), please just reveal your existance. 
-Seriously. Thanks. Luke Cairns. 
+Seriously. Thanks. Abigail Cairns. 
 '''
 
 

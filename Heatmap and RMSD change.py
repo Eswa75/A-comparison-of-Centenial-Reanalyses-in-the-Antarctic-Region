@@ -70,7 +70,7 @@ som_shape=[4,3]
 
 # merge the two MERRA2 datasets
 year_array=np.arange(1980,1999+1)
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
 filename='Node_dataset_MERRA2-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
 ncid1 =xr.open_dataset(os.path.join(directoryname,filename))
 year_array=np.arange(2000,2011)
@@ -85,7 +85,7 @@ MERRA2_histogram2,MERRA2_mean=create_year_histogram(ncid1,som_shape[0]*som_shape
 # merge three 20CRV2c datasets
 
 year_array=np.arange(1900,1919+1)
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
 filename='Node_dataset_20CRV2c-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
 ncid1 =xr.open_dataset(os.path.join(directoryname,filename))
 year_array=np.arange(1920,1939+1)
@@ -117,7 +117,7 @@ Twenty_histogram2,Twenty_mean=create_year_histogram(ncid1,som_shape[0]*som_shape
 
 # merge two ECMWF datasets
 year_array=np.arange(1980,1999+1)
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
 filename='Node_dataset_ECMWF-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
 ncid1 =xr.open_dataset(os.path.join(directoryname,filename))
 year_array=np.arange(2000,2011)
@@ -130,7 +130,7 @@ ECMWF_histogram2,ECMWF_mean=create_year_histogram(ncid1,som_shape[0]*som_shape[1
 
 # merge two ERA5 datasets
 year_array=np.arange(1980,1999+1)
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
 filename='Node_dataset_ERA5-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
 ncid1 =xr.open_dataset(os.path.join(directoryname,filename))
 year_array=np.arange(2000,2011)
@@ -142,7 +142,7 @@ ERA5_histogram2,ERA5_mean=create_year_histogram(ncid1,som_shape[0]*som_shape[1],
 
 # merge two NCEP/NCAR2 datasets
 year_array=np.arange(1980,1999+1)
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
 filename='Node_dataset_NCEP_NCAR2-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
 ncid1 =xr.open_dataset(os.path.join(directoryname,filename))
 year_array=np.arange(2000,2011)
@@ -155,7 +155,7 @@ NCEP_histogram2,NCEP_mean=create_year_histogram(ncid1,som_shape[0]*som_shape[1],
 
 # merge the three JRA55 datasets
 year_array=np.arange(1958,1979+1)
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
 filename='Node_dataset_JRA55-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
 ncid1 =xr.open_dataset(os.path.join(directoryname,filename))
 year_array=np.arange(1980,1999+1)
@@ -171,7 +171,7 @@ JRA55_histogram2,JRA55_mean=create_year_histogram(ncid1,som_shape[0]*som_shape[1
 
 # merge the three CERA datasets
 year_array=np.arange(1902,1919+1)
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'
 filename='Node_dataset_CERA-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
 ncid1 =xr.open_dataset(os.path.join(directoryname,filename))
 year_array=np.arange(1920,1939+1)
@@ -199,7 +199,7 @@ CERA_histogram2,CERA_mean=create_year_histogram(ncid1,som_shape[0]*som_shape[1],
 
 # merge the three ERA20C datasets
 year_array=np.arange(1900,1919+1)
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'
 filename='Node_dataset_ERA20C-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
 ncid1 =xr.open_dataset(os.path.join(directoryname,filename))
 year_array=np.arange(1920,1939+1)

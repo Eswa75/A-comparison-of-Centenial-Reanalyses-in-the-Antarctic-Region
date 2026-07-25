@@ -2,7 +2,7 @@
 """
 Created on Mon Jul 22 10:35:49 2019
 
-@author: Luke
+@author: Abigail
 """
 
 import numpy as np
@@ -20,7 +20,7 @@ import csv
 '''
 SOM32
 '''
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Final Results/Entropy_Coefficents/SOM32' 
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Final Results/Entropy_Coefficents/SOM32' 
 filename='ERA20C_Permutations.nc'
 ERA2032 =xr.open_dataset(os.path.join(directoryname,filename))
 filename='CERA_Permutations.nc'
@@ -31,7 +31,7 @@ CERA32 =xr.open_dataset(os.path.join(directoryname,filename))
 SOM43
 '''
 
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Final Results/Entropy_Coefficents/SOM43' 
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Final Results/Entropy_Coefficents/SOM43' 
 filename='ERA20C_Permutations.nc'
 ERA2043 =xr.open_dataset(os.path.join(directoryname,filename))
 filename='CERA_Permutations.nc'
@@ -41,7 +41,7 @@ CERA43 =xr.open_dataset(os.path.join(directoryname,filename))
 SOM86
 '''
 
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Final Results/Entropy_Coefficents/SOM86' 
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Final Results/Entropy_Coefficents/SOM86' 
 filename='ERA20C_Permutations.nc'
 ERA2086 =xr.open_dataset(os.path.join(directoryname,filename))
 filename='CERA_Permutations.nc'
