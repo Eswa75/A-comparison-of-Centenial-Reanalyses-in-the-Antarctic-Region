@@ -76,7 +76,7 @@ som_shape=[4,3] # define the shape of teh self organizing map (a 4 by 3 grid in 
 
 # merge two ECMWF datasets created by a previous program called RIS_EOF_SOM7_ECMWF
 year_array=np.arange(1980,1999+1)
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
 filename='Node_dataset_ECMWF-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
 ncid1 =xr.open_dataset(os.path.join(directoryname,filename))
 year_array=np.arange(2000,2011)
@@ -91,7 +91,7 @@ ECMWF_rmsd=RMSD(ECMWF_histogram2,ECMWF_mean)
 
 # merge two ERA5 datasets created by a previous program called RIS_EOF_SOM7_ECMWF
 year_array=np.arange(1980,1999+1)
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
 filename='Node_dataset_ERA5-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
 ncid1 =xr.open_dataset(os.path.join(directoryname,filename))
 year_array=np.arange(2000,2011)
@@ -105,7 +105,7 @@ ERA5_rmsd=RMSD(ERA5_histogram2,ECMWF_mean)
 # merge the two MERRA2 datasets created by a previous program RIS_EOF_SOM7_ECMWF
 
 year_array=np.arange(1980,1999+1)
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
 filename='Node_dataset_NCEP_NCAR2-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
 ncid1 =xr.open_dataset(os.path.join(directoryname,filename))
 year_array=np.arange(2000,2011)
@@ -120,7 +120,7 @@ NCEP_NCAR2_rmsd=RMSD(NCEP_NCAR2_histogram2,ECMWF_mean)
 # merge the two MERRA2 datasets created by a previous program RIS_EOF_SOM7_ECMWF
 
 year_array=np.arange(1980,1999+1)
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
 filename='Node_dataset_MERRA2-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
 ncid1 =xr.open_dataset(os.path.join(directoryname,filename))
 year_array=np.arange(2000,2011)
@@ -135,7 +135,7 @@ MERRA2_rmsd=RMSD(MERRA2_histogram2,ECMWF_mean)
 # merge 20CRV2c datasets
 
 year_array=np.arange(1900,1920)
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
 filename='Node_dataset_20CRV2c-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
 ncid1 =xr.open_dataset(os.path.join(directoryname,filename))
 year_array=np.arange(1920,1940)
@@ -170,7 +170,7 @@ Twenty_rmsd=RMSD(Twenty_histogram2,ECMWF_mean)
 #merge CERA Datasets 
 
 year_array=np.arange(1902,1919+1)
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
 filename='Node_dataset_CERA-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
 ncid1 =xr.open_dataset(os.path.join(directoryname,filename))
 year_array=np.arange(1920,1939+1)
@@ -206,7 +206,7 @@ CERA_rmsd=RMSD(CERA_histogram2,ECMWF_mean)
 #merge ERA20C Datasets 
 
 year_array=np.arange(1900,1920)
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
 filename='Node_dataset_ERA20C-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
 ncid1 =xr.open_dataset(os.path.join(directoryname,filename))
 year_array=np.arange(1920,1940)
@@ -241,7 +241,7 @@ ERA20C_rmsd=RMSD(ERA20C_histogram2,ECMWF_mean)
 
 # merge the three JRA55 datasets
 year_array=np.arange(1958,1979+1)
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
 filename='Node_dataset_JRA55-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
 ncid1 =xr.open_dataset(os.path.join(directoryname,filename))
 year_array=np.arange(1980,1999+1)

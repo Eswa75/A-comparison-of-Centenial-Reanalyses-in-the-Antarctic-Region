@@ -2,7 +2,7 @@
 """
 Created on Wed Jun  5 16:41:57 2019
 
-@author: Luke
+@author: Abigail
 """
 import numpy as np
 import pandas as pd
@@ -16,7 +16,7 @@ import time
 import statistics as st
 
 # Loads in ICOADS mothly total SLP observation number data
-directoryname = 'C:/Users/Luke/Desktop/Antarctic Research/Programs'
+directoryname = 'C:/Users/Abigail/Desktop/Antarctic Research/Programs'
 filename = 'slp.nobs.nc'
 ncid = xr.open_dataset(os.path.join(directoryname,filename))
 slp_obs = ncid.slp

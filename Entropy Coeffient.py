@@ -2,7 +2,7 @@
 """
 Created on Wed Apr 17 17:37:18 2019
 
-@author: Luke
+@author: Abigail
 """
 
 # -*- codinE: utf-8 -*-
@@ -57,7 +57,7 @@ def read_ensemble_data(ensemble_no,directoryname):
 
 
 def read_20CRV2c_data():
-    directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
+    directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
     year_array=np.arange(1900,1920)
     filename='Node_dataset_20CRV2c-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
     print('READING' +filename)
@@ -84,7 +84,7 @@ def read_20CRV2c_data():
 
 
 def read_ERA20C_data():
-    directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
+    directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
     year_array=np.arange(1900,1919+1)
     filename='Node_dataset_ERA20C-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
     print('READING' +filename)
@@ -109,7 +109,7 @@ def read_ERA20C_data():
 
 
 def read_JRA55_data():
-    directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
+    directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
     year_array=np.arange(1958,1979+1)
     filename='Node_dataset_JRA55-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
     print('READING' +filename)
@@ -128,7 +128,7 @@ def read_JRA55_data():
 
 
 def read_MERRA2_data():
-    directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
+    directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
     year_array=np.arange(1980,1999+1)
     filename='Node_dataset_MERRA2-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
     print('READING' +filename)
@@ -142,7 +142,7 @@ def read_MERRA2_data():
 
 
 def read_NCEP_NCAR2_data():
-    directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
+    directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
     year_array=np.arange(1980,1999+1)
     filename='Node_dataset_NCEP_NCAR2-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
     print('READING' +filename)
@@ -157,7 +157,7 @@ def read_NCEP_NCAR2_data():
 
 def read_ECMWF_data():
     year_array=np.arange(1980,1999+1)
-    directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
+    directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
     filename='Node_dataset_ECMWF-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
     print('READING' +filename)
     ncid1 =xr.open_dataset(os.path.join(directoryname,filename))    
@@ -170,7 +170,7 @@ def read_ECMWF_data():
 
 def read_ERA5_data():
     year_array=np.arange(1980,1999+1)
-    directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
+    directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
     filename='Node_dataset_ERA5-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
     print('READING' +filename)
     ncid1 =xr.open_dataset(os.path.join(directoryname,filename))    
@@ -184,7 +184,7 @@ def read_ERA5_data():
 
 
 def read_CERA_data():
-    directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/' 
+    directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/' 
     year_array=np.arange(1902,1920)
     filename='Node_dataset_CERA-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
     print('READING' +filename)
@@ -417,7 +417,7 @@ output = output.dependency.to_dataset(name='CERA')
 Twenty_cr_output = xr.merge([Twenty_cr_output,output])
 
 
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Final Results/Entropy_Coefficents/'
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Final Results/Entropy_Coefficents/'
 filename='CR20_Permutations.nc'
 Twenty_cr_output.to_netcdf(directoryname+filename)
 
@@ -487,7 +487,7 @@ output = output.dependency.to_dataset(name='CERA')
 ERA_Interim_output = xr.merge([ERA_Interim_output,output])
 
 
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Final Results/Entropy_Coefficents/'
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Final Results/Entropy_Coefficents/'
 filename='ERA_Interim_Permutations.nc'
 ERA_Interim_output.to_netcdf(directoryname+filename)
 
@@ -553,7 +553,7 @@ output = output.dependency.to_dataset(name='CERA')
 JRA55_output = xr.merge([JRA55_output,output])
 
 
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Final Results/Entropy_Coefficents/'
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Final Results/Entropy_Coefficents/'
 filename='JRA55_Permutations.nc'
 JRA55_output.to_netcdf(directoryname+filename) 
 
@@ -616,7 +616,7 @@ NCEP2_output = xr.merge([NCEP2_output,output])
 
 
 
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Final Results/Entropy_Coefficents/'
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Final Results/Entropy_Coefficents/'
 filename='NCEP2_Permutations.nc'
 NCEP2_output.to_netcdf(directoryname+filename) 
 
@@ -683,7 +683,7 @@ MERRA2_output = xr.merge([MERRA2_output,output])
 
 
 
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Final Results/Entropy_Coefficents/'
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Final Results/Entropy_Coefficents/'
 filename='MERRA2_Permutations.nc'
 MERRA2_output.to_netcdf(directoryname+filename) 
 
@@ -751,7 +751,7 @@ output = output.dependency.to_dataset(name='CERA')
 ERA20C_output = xr.merge([ERA20C_output,output])
 
 
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Final Results/Entropy_Coefficents/'
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Final Results/Entropy_Coefficents/'
 filename='ERA20C_Permutations.nc'
 ERA20C_output.to_netcdf(directoryname+filename) 
 
@@ -814,7 +814,7 @@ plt.plot(output.time,output.dependency.values,color='magenta',marker="^",label="
 output = output.dependency.to_dataset(name='ERA20C')
 CERA_output = xr.merge([CERA_output,output])
 
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Final Results/Entropy_Coefficents/'
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Final Results/Entropy_Coefficents/'
 filename='CERA_Permutations.nc'
 CERA_output.to_netcdf(directoryname+filename) 
 
@@ -886,7 +886,7 @@ plt.plot(output.time,output.dependency.values,color='green',marker="^",label="ER
 output = output.dependency.to_dataset(name='CERA')
 ERA5_output = xr.merge([ERA5_output,output])
 
-directoryname='C:/Users/Luke/Desktop/Antarctic Research/Final Results/Entropy_Coefficents/'
+directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Final Results/Entropy_Coefficents/'
 filename='ERA5_Permutations.nc'
 ERA5_output.to_netcdf(directoryname+filename)  
 

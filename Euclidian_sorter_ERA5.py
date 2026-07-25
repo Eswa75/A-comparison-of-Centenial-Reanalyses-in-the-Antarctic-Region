@@ -143,12 +143,12 @@ for period in range(2):
 
 
     # read SOM patterns from RISES7 code
-    directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
+    directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
     variable_name='variable_u'
     filename=variable_name+'_RISES7.nc'
     som_u=xr.open_dataset(os.path.join(directoryname,filename)) 
     
-    directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
+    directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
     variable_name='variable_v'
     filename=variable_name+'_RISES7.nc'
     som_v=xr.open_dataset(os.path.join(directoryname,filename)) 
@@ -176,7 +176,7 @@ for period in range(2):
 
 
     # writing xarray to a netcdf file.
-    directoryname='C:/Users/Luke/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
+    directoryname='C:/Users/Abigail/Desktop/Antarctic Research/Synoptic Patterns and Comparisons/'  
     filename='Node_dataset_ERA5-'+str(year_array[0])+'-'+str(year_array[-1])+'_RISES7.nc'
     node_dataset.to_netcdf(directoryname+filename)  
     print(period)

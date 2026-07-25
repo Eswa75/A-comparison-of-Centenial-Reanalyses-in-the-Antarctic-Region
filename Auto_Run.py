@@ -2,7 +2,7 @@
 """
 Created on Thu Jul 25 01:36:21 2019
 
-@author: Luke
+@author: Abigail
 
 
 The intention of this program is to create a master file to run the Self Organising Map 
